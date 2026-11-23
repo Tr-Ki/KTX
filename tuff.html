@@ -293,6 +293,23 @@
       flex-direction: column;
       gap: 10px;
     }
+    .site-footer {
+      flex-shrink: 0;
+      padding: 9px 14px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 10px;
+      line-height: 1.5;
+      text-align: center;
+    }
+    .site-footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .site-footer a:hover,
+    .site-footer a:focus-visible {
+      text-decoration: underline;
+    }
 
     /* ==================== FOOD CARDS ==================== */
     .food-card {
@@ -1955,6 +1972,10 @@
       </div>
 
       <div id="panel-body" class="panel-body"></div>
+      <footer class="site-footer">
+        © 2026 Phan Trung Kiên. Mọi quyền được bảo lưu.
+        Liên hệ: <a href="mailto:phantrungkien216@gmail.com">phantrungkien216@gmail.com</a>
+      </footer>
     </aside>
 
     <main class="viewport-wrap">
