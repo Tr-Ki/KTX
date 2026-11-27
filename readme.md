@@ -2,6 +2,8 @@
 
 Hệ thống bản đồ 3D tương tác trực quan kết hợp nền tảng tìm kiếm, khám phá và đánh giá các điểm bán đồ ăn tại Ký túc xá Khu B – Đại học Quốc gia TP. Hồ Chí Minh.
 
+🌐 **Trải nghiệm website:** [Mở bản đồ ẩm thực KTX Khu B](https://tr-ki.github.io/KTX/)
+
 ---
 
 ## 🌟 Tính năng nổi bật
